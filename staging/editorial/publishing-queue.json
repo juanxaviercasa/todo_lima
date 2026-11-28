@@ -1494,10 +1494,10 @@
     "slug": "guias-oficiales-de-turismo-como-consultar-registros-y-acreditaciones",
     "title": "Guías oficiales de turismo: cómo consultar registros y acreditaciones",
     "category": "negocios-locales",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-11-28",
+    "published_slot": "tarde",
+    "batch_day": 49
   },
   {
     "article_id": "TLB-151",
