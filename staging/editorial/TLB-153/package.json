@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-153",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "catering-para-reuniones-en-lima-como-definir-el-servicio-que-necesitas",
     "title": "Catering para reuniones en Lima: cómo definir el servicio que necesitas",
@@ -14,8 +14,8 @@
       "vida-practica"
     ],
     "description": "Guía sobre catering para reuniones en lima: cómo definir el servicio que necesitas en Lima: historia, ingredientes, recomendaciones y consejos prácticos...",
-    "published": "2026-09-13",
-    "modified": "2026-10-10",
+    "published": "2026-11-29",
+    "modified": "2026-11-29",
     "cover": "catering-para-reuniones-en-lima-como-definir-el-servicio-que-necesitas-portada-restaurante-limeno",
     "internal": [
       "catering-para-reuniones-en-lima-como-definir-el-servicio-que-necesitas-emplatado-gastronomico",
@@ -418,8 +418,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-11-29",
+    "publication_slot": "tarde"
   }
 }

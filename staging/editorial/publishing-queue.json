@@ -1524,10 +1524,10 @@
     "slug": "catering-para-reuniones-en-lima-como-definir-el-servicio-que-necesitas",
     "title": "Catering para reuniones en Lima: cómo definir el servicio que necesitas",
     "category": "gastronomia-limena",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-11-29",
+    "published_slot": "tarde",
+    "batch_day": 50
   },
   {
     "article_id": "TLB-154",
