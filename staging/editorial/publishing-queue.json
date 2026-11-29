@@ -1514,10 +1514,10 @@
     "slug": "arte-urbano-en-lima-como-observarlo-sin-confundir-autorias",
     "title": "Arte urbano en Lima: cómo observarlo sin confundir autorías",
     "category": "cultura-y-tradiciones",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-11-29",
+    "published_slot": "mañana",
+    "batch_day": 50
   },
   {
     "article_id": "TLB-153",
