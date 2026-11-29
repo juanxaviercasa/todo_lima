@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-151",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "la-expansion-de-lima-hacia-sus-antiguos-balnearios",
     "title": "La expansión de Lima hacia sus antiguos balnearios",
@@ -14,8 +14,8 @@
       "memoria-historica"
     ],
     "description": "Estudio histórico sobre expansión de lima hacia sus antiguos balnearios: contexto documental, hitos cronológicos y fuentes archivísticas en Lima.",
-    "published": "2026-09-11",
-    "modified": "2026-10-10",
+    "published": "2026-11-28",
+    "modified": "2026-11-28",
     "cover": "la-expansion-de-lima-hacia-sus-antiguos-balnearios-portada-panoramica-historica-lima",
     "internal": [
       "la-expansion-de-lima-hacia-sus-antiguos-balnearios-legajos-cartografia-antigua",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-11-28",
+    "publication_slot": "noche"
   }
 }

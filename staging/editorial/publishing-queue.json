@@ -1504,10 +1504,10 @@
     "slug": "la-expansion-de-lima-hacia-sus-antiguos-balnearios",
     "title": "La expansión de Lima hacia sus antiguos balnearios",
     "category": "historia-de-lima",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-11-28",
+    "published_slot": "noche",
+    "batch_day": 49
   },
   {
     "article_id": "TLB-152",

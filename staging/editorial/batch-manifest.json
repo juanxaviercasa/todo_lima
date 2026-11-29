@@ -394,8 +394,8 @@
     "consolidated_json": "staging/editorial/all-180-posts.json"
   },
   "last_published_date": "2026-11-28",
-  "last_published_slot": "tarde",
+  "last_published_slot": "noche",
   "last_batch_day": 49,
-  "published_count": 150,
-  "queued_count": 30
+  "published_count": 151,
+  "queued_count": 29
 }
