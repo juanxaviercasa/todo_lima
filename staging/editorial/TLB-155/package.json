@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-155",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "cementerio-presbitero-maestro-patrimonio-y-condiciones-de-los-recorridos",
     "title": "Cementerio Presbítero Maestro: patrimonio y condiciones de los recorridos",
@@ -14,8 +14,8 @@
       "turismo-responsable"
     ],
     "description": "Guía completa sobre cementerio presbítero maestro: patrimonio y condiciones de los recorridos: historia, arquitectura, horarios de visita y recomendacio...",
-    "published": "2026-09-15",
-    "modified": "2026-10-10",
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
     "cover": "cementerio-presbitero-maestro-patrimonio-y-condiciones-de-los-recorridos-portada-presbitero-maestro",
     "internal": [
       "cementerio-presbitero-maestro-patrimonio-y-condiciones-de-los-recorridos-escultura-marmol-mausoleo",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-11-30",
+    "publication_slot": "mañana"
   }
 }
