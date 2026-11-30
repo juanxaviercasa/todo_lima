@@ -1534,10 +1534,10 @@
     "slug": "talleres-de-danza-en-lima-niveles-y-condiciones-antes-de-inscribirse",
     "title": "Talleres de danza en Lima: niveles y condiciones antes de inscribirse",
     "category": "planes-y-bienestar",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-11-29",
+    "published_slot": "noche",
+    "batch_day": 50
   },
   {
     "article_id": "TLB-155",
