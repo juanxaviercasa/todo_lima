@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-156",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "como-organizar-una-reunion-en-casa-y-coordinar-varios-proveedores",
     "title": "Cómo organizar una reunión en casa y coordinar varios proveedores",
@@ -14,8 +14,8 @@
       "indecopi"
     ],
     "description": "Guía práctica sobre organizar una reunión en casa y coordinar varios proveedores en Lima: recomendaciones, pasos preventivos y fuentes oficiales.",
-    "published": "2026-09-16",
-    "modified": "2026-10-10",
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
     "cover": "como-organizar-una-reunion-en-casa-y-coordinar-varios-proveedores-portada-administracion-edificio",
     "internal": [
       "como-organizar-una-reunion-en-casa-y-coordinar-varios-proveedores-checklist-mantenimiento-tecnico",
@@ -433,8 +433,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-11-30",
+    "publication_slot": "noche"
   }
 }
