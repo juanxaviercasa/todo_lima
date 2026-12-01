@@ -1574,10 +1574,10 @@
     "slug": "como-preparar-la-informacion-de-tu-negocio-para-atender-consultas-por-whatsapp",
     "title": "Cómo preparar la información de tu negocio para atender consultas por WhatsApp",
     "category": "negocios-locales",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-01",
+    "published_slot": "tarde",
+    "batch_day": 52
   },
   {
     "article_id": "TLB-159",
