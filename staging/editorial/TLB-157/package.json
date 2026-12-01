@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-157",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "jesus-maria-espacios-publicos-y-recursos-culturales-para-vecinos",
     "title": "Jesús María: espacios públicos y recursos culturales para vecinos",
@@ -14,8 +14,8 @@
       "vida-local"
     ],
     "description": "Guía completa para recorrer Jesús María: patrimonio, parques, gastronomía local, transporte y recomendaciones para un paseo sin prisas.",
-    "published": "2026-09-17",
-    "modified": "2026-10-10",
+    "published": "2026-12-01",
+    "modified": "2026-12-01",
     "cover": "jesus-maria-espacios-publicos-y-recursos-culturales-para-vecinos-portada-feria-cultural-plaza",
     "internal": [
       "jesus-maria-espacios-publicos-y-recursos-culturales-para-vecinos-instrumentos-artesanias-muestra",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-01",
+    "publication_slot": "mañana"
   }
 }
