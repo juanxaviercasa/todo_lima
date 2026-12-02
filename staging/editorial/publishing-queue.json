@@ -1584,10 +1584,10 @@
     "slug": "historia-del-abastecimiento-de-agua-en-lima",
     "title": "Historia del abastecimiento de agua en Lima",
     "category": "historia-de-lima",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-02",
+    "published_slot": "mañana",
+    "batch_day": 53
   },
   {
     "article_id": "TLB-160",
