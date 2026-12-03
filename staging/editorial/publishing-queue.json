@@ -1614,10 +1614,10 @@
     "slug": "clases-de-musica-en-lima-como-comparar-formatos-y-objetivos",
     "title": "Clases de música en Lima: cómo comparar formatos y objetivos",
     "category": "planes-y-bienestar",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-03",
+    "published_slot": "mañana",
+    "batch_day": 54
   },
   {
     "article_id": "TLB-163",
