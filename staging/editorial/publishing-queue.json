@@ -1624,10 +1624,10 @@
     "slug": "circuito-magico-del-agua-que-comprobar-antes-de-organizar-una-salida",
     "title": "Circuito Mágico del Agua: qué comprobar antes de organizar una salida",
     "category": "lugares-y-patrimonio",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-03",
+    "published_slot": "tarde",
+    "batch_day": 54
   },
   {
     "article_id": "TLB-164",
