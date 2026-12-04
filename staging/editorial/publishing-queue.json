@@ -1644,10 +1644,10 @@
     "slug": "san-borja-como-preparar-un-recorrido-entre-espacios-culturales",
     "title": "San Borja: cómo preparar un recorrido entre espacios culturales",
     "category": "barrios-y-distritos",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-04",
+    "published_slot": "tarde",
+    "batch_day": 55
   },
   {
     "article_id": "TLB-166",
