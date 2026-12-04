@@ -1634,10 +1634,10 @@
     "slug": "como-solicitar-fotografia-para-un-evento-entregables-y-autorizaciones",
     "title": "Cómo solicitar fotografía para un evento: entregables y autorizaciones",
     "category": "vida-practica",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-03",
+    "published_slot": "noche",
+    "batch_day": 54
   },
   {
     "article_id": "TLB-165",
