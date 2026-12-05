@@ -1674,10 +1674,10 @@
     "slug": "fotografia-urbana-en-lima-permisos-respeto-y-documentacion",
     "title": "Fotografía urbana en Lima: permisos, respeto y documentación",
     "category": "cultura-y-tradiciones",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-05",
+    "published_slot": "tarde",
+    "batch_day": 56
   },
   {
     "article_id": "TLB-169",

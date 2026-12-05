@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-168",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "fotografia-urbana-en-lima-permisos-respeto-y-documentacion",
     "title": "Fotografía urbana en Lima: permisos, respeto y documentación",
@@ -14,8 +14,8 @@
       "cultura-y-tradiciones"
     ],
     "description": "Estudio cultural sobre fotografía urbana en lima: permisos, respeto y documentación en Lima: historia, expresiones vivas, espacios de difusión y fuentes...",
-    "published": "2026-09-28",
-    "modified": "2026-10-10",
+    "published": "2026-12-05",
+    "modified": "2026-12-05",
     "cover": "fotografia-urbana-en-lima-permisos-respeto-y-documentacion-portada-estudio-impresion-grafica",
     "internal": [
       "fotografia-urbana-en-lima-permisos-respeto-y-documentacion-pruebas-color-calidad-papel",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-05",
+    "publication_slot": "tarde"
   }
 }
