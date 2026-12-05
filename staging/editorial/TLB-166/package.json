@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-166",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "como-solicitar-una-resena-sin-comprar-opiniones-ni-condicionar-incentivos",
     "title": "Cómo solicitar una reseña sin comprar opiniones ni condicionar incentivos",
@@ -14,8 +14,8 @@
       "negocios-locales"
     ],
     "description": "Guía práctica sobre solicitar una reseña sin comprar opiniones ni condicionar incentivos en Lima: buenas prácticas, obligaciones legales y herramientas ...",
-    "published": "2026-09-26",
-    "modified": "2026-10-10",
+    "published": "2026-12-04",
+    "modified": "2026-12-04",
     "cover": "como-solicitar-una-resena-sin-comprar-opiniones-ni-condicionar-incentivos-portada-vivienda-servicios-hogar",
     "internal": [
       "como-solicitar-una-resena-sin-comprar-opiniones-ni-condicionar-incentivos-presupuesto-desglosado-garantia",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-04",
+    "publication_slot": "noche"
   }
 }
