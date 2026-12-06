@@ -1694,10 +1694,10 @@
     "slug": "como-preparar-una-excursion-corta-fuera-de-lima-sin-confundir-distancias",
     "title": "Cómo preparar una excursión corta fuera de Lima sin confundir distancias",
     "category": "planes-y-bienestar",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-06",
+    "published_slot": "mañana",
+    "batch_day": 57
   },
   {
     "article_id": "TLB-171",

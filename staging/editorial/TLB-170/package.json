@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-170",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "como-preparar-una-excursion-corta-fuera-de-lima-sin-confundir-distancias",
     "title": "Cómo preparar una excursión corta fuera de Lima sin confundir distancias",
@@ -14,8 +14,8 @@
       "vida-urbana"
     ],
     "description": "Guía sobre preparar una excursión corta fuera de lima sin confundir distancias en Lima: planificación, requisitos oficiales, accesibilidad y consejos pa...",
-    "published": "2026-09-30",
-    "modified": "2026-10-10",
+    "published": "2026-12-06",
+    "modified": "2026-12-06",
     "cover": "como-preparar-una-excursion-corta-fuera-de-lima-sin-confundir-distancias-portada-fin-semana-parque",
     "internal": [
       "como-preparar-una-excursion-corta-fuera-de-lima-sin-confundir-distancias-agenda-cultural-parque",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-06",
+    "publication_slot": "mañana"
   }
 }
