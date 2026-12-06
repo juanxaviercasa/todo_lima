@@ -1684,10 +1684,10 @@
     "slug": "cafe-de-especialidad-en-lima-conceptos-para-entender-una-carta",
     "title": "Café de especialidad en Lima: conceptos para entender una carta",
     "category": "gastronomia-limena",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-05",
+    "published_slot": "noche",
+    "batch_day": 56
   },
   {
     "article_id": "TLB-170",

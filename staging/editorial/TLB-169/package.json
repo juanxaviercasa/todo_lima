@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-169",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "cafe-de-especialidad-en-lima-conceptos-para-entender-una-carta",
     "title": "Café de especialidad en Lima: conceptos para entender una carta",
@@ -14,8 +14,8 @@
       "ocio-urbano"
     ],
     "description": "Guía sobre café de especialidad en lima: conceptos para entender una carta en Lima: historia, ingredientes, recomendaciones y consejos prácticos para el...",
-    "published": "2026-09-29",
-    "modified": "2026-10-10",
+    "published": "2026-12-05",
+    "modified": "2026-12-05",
     "cover": "cafe-de-especialidad-en-lima-conceptos-para-entender-una-carta-portada-cafeteria-especialidad",
     "internal": [
       "cafe-de-especialidad-en-lima-conceptos-para-entender-una-carta-extraccion-cafe-filtrado",
@@ -418,8 +418,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-05",
+    "publication_slot": "noche"
   }
 }
