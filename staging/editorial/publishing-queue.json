@@ -1704,10 +1704,10 @@
     "slug": "como-preparar-una-visita-a-un-museo-con-ninos",
     "title": "Cómo preparar una visita a un museo con niños",
     "category": "lugares-y-patrimonio",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-06",
+    "published_slot": "tarde",
+    "batch_day": 57
   },
   {
     "article_id": "TLB-172",
