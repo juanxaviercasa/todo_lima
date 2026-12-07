@@ -1714,10 +1714,10 @@
     "slug": "como-contratar-impresion-de-materiales-medidas-pruebas-y-entrega",
     "title": "Cómo contratar impresión de materiales: medidas, pruebas y entrega",
     "category": "vida-practica",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-06",
+    "published_slot": "noche",
+    "batch_day": 57
   },
   {
     "article_id": "TLB-173",
