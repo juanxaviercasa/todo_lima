@@ -1724,10 +1724,10 @@
     "slug": "barrios-altos-memoria-vecinal-y-planificacion-de-una-visita-respetuosa",
     "title": "Barrios Altos: memoria vecinal y planificación de una visita respetuosa",
     "category": "barrios-y-distritos",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-07",
+    "published_slot": "mañana",
+    "batch_day": 58
   },
   {
     "article_id": "TLB-174",

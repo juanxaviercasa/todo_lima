@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-173",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "barrios-altos-memoria-vecinal-y-planificacion-de-una-visita-respetuosa",
     "title": "Barrios Altos: memoria vecinal y planificación de una visita respetuosa",
@@ -14,8 +14,8 @@
       "vida-local"
     ],
     "description": "Guía completa para recorrer Barrios Altos: patrimonio, parques, gastronomía local, transporte y recomendaciones para un paseo sin prisas.",
-    "published": "2026-10-03",
-    "modified": "2026-10-10",
+    "published": "2026-12-07",
+    "modified": "2026-12-07",
     "cover": "barrios-altos-memoria-vecinal-y-planificacion-de-una-visita-respetuosa-portada-calle-barrios-altos",
     "internal": [
       "barrios-altos-memoria-vecinal-y-planificacion-de-una-visita-respetuosa-zaguan-quinta-historica",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-07",
+    "publication_slot": "mañana"
   }
 }
