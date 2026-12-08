@@ -1754,10 +1754,10 @@
     "slug": "ferias-culturales-en-lima-como-encontrar-programacion-vigente",
     "title": "Ferias culturales en Lima: cómo encontrar programación vigente",
     "category": "cultura-y-tradiciones",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-08",
+    "published_slot": "mañana",
+    "batch_day": 59
   },
   {
     "article_id": "TLB-177",
