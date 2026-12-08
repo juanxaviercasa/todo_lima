@@ -1734,10 +1734,10 @@
     "slug": "como-preparar-una-entrevista-documentada-sobre-la-historia-de-un-negocio-local",
     "title": "Cómo preparar una entrevista documentada sobre la historia de un negocio local",
     "category": "negocios-locales",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-07",
+    "published_slot": "noche",
+    "batch_day": 58
   },
   {
     "article_id": "TLB-175",
