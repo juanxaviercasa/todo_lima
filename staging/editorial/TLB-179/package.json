@@ -2,7 +2,7 @@
   "schema_version": 1,
   "template": false,
   "article_id": "TLB-179",
-  "stage": "en_cola",
+  "stage": "publicado",
   "content": {
     "slug": "como-usar-catalogos-y-visitas-virtuales-para-conocer-el-patrimonio-limeno",
     "title": "Cómo usar catálogos y visitas virtuales para conocer el patrimonio limeño",
@@ -14,8 +14,8 @@
       "turismo-responsable"
     ],
     "description": "Guía completa sobre usar catálogos y visitas virtuales para conocer el patrimonio limeño: historia, arquitectura, horarios de visita y recomendaciones o...",
-    "published": "2026-10-09",
-    "modified": "2026-10-10",
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
     "cover": "como-usar-catalogos-y-visitas-virtuales-para-conocer-el-patrimonio-limeno-portada-patrimonio-arquitectura",
     "internal": [
       "como-usar-catalogos-y-visitas-virtuales-para-conocer-el-patrimonio-limeno-detalle-casona-historica",
@@ -429,8 +429,8 @@
     "all_claims_sourced": true,
     "links_verified": true,
     "ready_for_review": true,
-    "publication_approved": false,
-    "publication_date": null,
-    "publication_slot": null
+    "publication_approved": true,
+    "publication_date": "2026-12-09",
+    "publication_slot": "mañana"
   }
 }

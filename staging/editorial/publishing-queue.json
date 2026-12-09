@@ -1784,10 +1784,10 @@
     "slug": "como-usar-catalogos-y-visitas-virtuales-para-conocer-el-patrimonio-limeno",
     "title": "Cómo usar catálogos y visitas virtuales para conocer el patrimonio limeño",
     "category": "lugares-y-patrimonio",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-09",
+    "published_slot": "mañana",
+    "batch_day": 60
   },
   {
     "article_id": "TLB-180",
