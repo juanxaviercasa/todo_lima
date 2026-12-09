@@ -1774,10 +1774,10 @@
     "slug": "como-construir-un-calendario-familiar-de-actividades-sin-saturar-el-fin-de-semana",
     "title": "Cómo construir un calendario familiar de actividades sin saturar el fin de semana",
     "category": "planes-y-bienestar",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-08",
+    "published_slot": "noche",
+    "batch_day": 59
   },
   {
     "article_id": "TLB-179",
