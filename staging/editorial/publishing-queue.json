@@ -1794,9 +1794,9 @@
     "slug": "como-guardar-constancias-y-presentar-una-incidencia-despues-de-un-servicio",
     "title": "Cómo guardar constancias y presentar una incidencia después de un servicio",
     "category": "vida-practica",
-    "status": "en_cola",
-    "published_at": null,
-    "published_slot": null,
-    "batch_day": null
+    "status": "publicado",
+    "published_at": "2026-12-09",
+    "published_slot": "noche",
+    "batch_day": 60
   }
 ]
